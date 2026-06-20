@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-06-20T15:02:02.823Z",
+    "end": "2026-06-20T15:02:08.546Z",
+    "duration": 5723,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "370e0e0b-3a48-498f-8de1-cf65cda2ab71",
+      "title": "",
+      "fullFile": "cypress\\e2e\\checkout.cy.js",
+      "file": "cypress\\e2e\\checkout.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "5d3aeb2a-e414-4870-9611-66ffe5529dc8",
+          "title": "Checkout Feature",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "User can complete checkout process",
+              "fullTitle": "Checkout Feature User can complete checkout process",
+              "timedOut": null,
+              "duration": 5591,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.login();\n// Add product\ncy.get(\".inventory_item button\").first().click();\n// Go to cart\ncy.get(\".shopping_cart_link\").click();\ncy.get(\"#checkout\").click();\n// Fill customer data\ncy.get(\"#first-name\").type(\"yeyen\");\ncy.get(\"#last-name\").type(\"sirait\");\ncy.get(\"#postal-code\").type(\"12345\");\ncy.get(\"#continue\").click();\n// Finish order\ncy.get(\"#finish\").click();\ncy.contains(\"Thank you for your order\").should(\"be.visible\");",
+              "err": {},
+              "uuid": "84473238-e953-40eb-88dc-47b87275c930",
+              "parentUUID": "5d3aeb2a-e414-4870-9611-66ffe5529dc8",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "84473238-e953-40eb-88dc-47b87275c930"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 5591,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}
